@@ -1,0 +1,203 @@
+body{
+  margin: auto;
+  background-image: url("image.jpg");
+  background-size: cover;
+  font-size: medium;
+  font-family: sans-serif;
+  text-align: center;
+  text-decoration: none;
+  height: 180vh;
+  text-size-adjust: cover;
+}
+
+.container{
+  background: orange;
+  max-width: 300px;
+  margin: auto;
+  border: 5px solid black;
+  border-radius: 20px;
+}
+
+#logo{
+  width: 300px;
+  display: block;
+  margin: auto;
+  border: 8px solid black;
+  border-radius: 700px;
+}
+
+h1{
+  margin-top: 10px;
+  margin-bottom: 0;
+  text-align: center;
+  text-shadow: 5px 5px 5px black;
+  font-size: 50px;
+  color: greenyellow;
+}
+
+h2{
+  margin-top: 10px;
+  margin-bottom: 10px;
+  font-size: 50px;
+}
+
+h3{
+  margin-top: 5px;
+  margin-bottom: 5px;
+  text-align: center;
+  text-shadow: 3px 3px 3px black;
+  font-size: 30px;
+  color: yellow;
+}
+
+h4{
+  margin-top: 10px;
+  text-align: center;
+  text-shadow: 2px 0px 0px white;
+  font-size: larger;
+}
+
+p{
+  text-align: center;
+  text-shadow: 4px 4px 4px black;
+  font-size: 20px;
+  color: yellow;
+}
+
+button{
+    border: 1px solid black;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: white;
+    font-weight: bold;
+    width: 200px;
+    margin-bottom: 5px;
+    border-radius: 5px;
+}
+
+#increment-btn{
+    background: green; 
+}
+#increment-btn:hover{
+  background: blue;
+  font-size: larger;
+}
+
+.contain{
+    background: orangered;
+    color: white;
+    text-decoration: none;
+    max-width: fit-content;
+    margin: 5px auto;
+    padding: 5px auto;
+    padding-left: 5px;
+    padding-right: 5px;
+    border: 5px solid black;
+    border-radius: 20px;
+}
+
+#facebook{
+    background: skyblue;
+}
+
+#x{
+  background: white;
+}
+
+#tiktok{
+  background: rgb(50, 47, 47);
+}
+
+#youtube{
+  background: rgb(243, 39, 39);
+  text-decoration: none;
+  color: white;
+}
+
+header{
+  text-shadow: 4px 4px 4px black;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  font-size: 30px;
+}
+
+li{
+  margin-bottom: 20px;
+  text-align: left;
+  font-size: 20px;
+  color: white;
+}
+
+b{
+  color: black;
+}
+
+.text{
+  margin: auto;
+  margin-left: auto;
+  margin-right: auto;
+  background: orange;
+  max-width: fit-content;
+  min-width: fit-content;
+  border: 5px solid black;
+  border-radius: 20px;
+}
+
+#head{
+  color: pink;
+}
+
+footer{
+  margin-top: 20px;
+  background: white;
+  max-width: 1500px;
+  border: 3px solid black;
+  border-radius: 3px;
+}
+
+#facebook:hover{
+  background: white;
+  font-size: larger;
+}
+
+#x:hover{
+  background: white;
+  font-size: larger;
+}
+
+#tiktok:hover{
+  background: white;
+  font-size: larger;
+}
+
+#youtube:hover{
+  background: white;
+  font-size: larger;
+}
+
+#email:hover{
+  font-size: larger;
+}
+
+a{
+  text-decoration: none;
+  color: rgb(91, 9, 214);
+}
+
+#mine:hover{
+  font-size: larger;
+}
+
+#ALLIANCE{
+  color: black;
+  text-shadow: none;
+}
+
+#ALLIANCE-LINK{
+  color: yellowgreen;
+  text-decoration: underline;
+}
+
+#ALLIANCE-LINK:hover{
+  font-size: larger;
+}
